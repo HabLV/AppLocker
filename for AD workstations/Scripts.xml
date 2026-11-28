@@ -42,6 +42,10 @@
       <Conditions>
         <FilePathCondition Path="*" />
       </Conditions>
+      <Exceptions>
+        <FilePathCondition Path="%HOT%\*"/>
+        <FilePathCondition Path="%REMOVABLE%\*"/>
+      </Exceptions>
     </FilePathRule>
   </RuleCollection>
 </AppLockerPolicy>
