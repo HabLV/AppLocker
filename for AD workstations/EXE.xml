@@ -79,6 +79,10 @@
       <Conditions>
         <FilePathCondition Path="*" />
       </Conditions>
+      <Exceptions>
+        <FilePathCondition Path="%HOT%\*"/>
+        <FilePathCondition Path="%REMOVABLE%\*"/>
+      </Exceptions>
     </FilePathRule>
     <FilePathRule Id="fd58efe4-a598-460c-a8ec-c237d29dc936" Name="C:\PROGRAMDATA\MICROSOFT\WINDOWS DEFENDER\*" Description="Allows Everyone to execute from %OSDRIVE%\PROGRAMDATA\MICROSOFT\WINDOWS DEFENDER\*" UserOrGroupSid="S-1-1-0" Action="Allow">
       <Conditions>
